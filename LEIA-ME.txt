@@ -1,0 +1,25 @@
+STYLO — versão experimental 0.1
+
+O que esta versão já faz:
+- Conversa com respostas livres, construídas por regras e modelos simples de frase.
+- Guarda ensinamentos na memória local do navegador.
+- Reconhece algumas frases de ensino, como "aprenda que..." e "me ensina...".
+- Guarda algumas pistas explícitas sobre preferências e expressões.
+- Mostra o diário de conhecimentos.
+- Exporta e importa a memória em JSON.
+- Inclui arquivos para instalação como PWA e cache offline.
+
+Limitações importantes:
+- Esta ainda NÃO é uma IA neural nem um modelo de linguagem. É um primeiro cérebro experimental, limitado e baseado em regras.
+- Ela não aprende automaticamente tudo o que aparece na conversa. Para ensinar fatos, use a aba "Ensinar" ou comece a mensagem com "aprenda que...".
+- A interpretação de frases é simples e pode falhar. Corrija os ensinamentos quando necessário.
+- A memória fica neste navegador/aparelho. Exporte uma cópia de tempos em tempos.
+
+Como testar:
+1. Abra index.html em um navegador compatível.
+2. Para instalar como PWA e garantir o modo offline, os arquivos precisam estar publicados em um endereço HTTPS.
+3. Depois de abrir o endereço uma vez com internet, adicione à Tela de Início pelo Safari.
+4. Abra o Stylo uma vez online para o cache inicial ser criado; depois teste em modo avião.
+
+Nota para iPhone:
+O iOS pode tratar arquivos HTML abertos diretamente pelo app Arquivos de forma diferente de um site instalado. Para a instalação PWA confiável, use hospedagem HTTPS.

@@ -1,0 +1,10 @@
+{
+  "name": "Stylo",
+  "short_name": "Stylo",
+  "description": "Uma IA experimental que aprende aos poucos.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c1711",
+  "theme_color": "#153d2b",
+  "lang": "pt-BR"
+}
