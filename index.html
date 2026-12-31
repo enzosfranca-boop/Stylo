@@ -1,69 +1,18 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#153d2b">
-  <meta name="description" content="Stylo — uma IA experimental que aprende aos poucos.">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css">
-  <title>Stylo</title>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#153d2b"><meta name="description" content="Stylo — uma IA experimental que conversa e aprende aos poucos.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>Stylo</title>
 </head>
-<body>
-  <main class="app">
-    <header>
-      <div class="mark">S</div>
-      <div class="brand">
-        <h1>Stylo</h1>
-        <p>aprendendo um pouquinho de cada vez</p>
-      </div>
-      <span class="offline" id="connection">● local</span>
-    </header>
-
-    <section class="intro" id="intro">
-      <strong>Oi! Eu sou o Stylo.</strong>
-      <p>Eu ainda sei bem pouca coisa. Se eu não souber, pode me ensinar. Às vezes vou tentar juntar o que já aprendi para descobrir algo.</p>
-    </section>
-
-    <section class="chat" id="chat" aria-live="polite">
-      <div class="message stylo"><span class="who">Stylo</span>Oi! Tem alguma coisa que eu deveria saber? (Espero que não seja uma prova.)</div>
-    </section>
-
-    <form id="composer" class="composer">
-      <input id="messageInput" autocomplete="off" placeholder="Converse ou me ensine alguma coisa..." aria-label="Mensagem">
-      <button type="submit">Enviar</button>
-    </form>
-
-    <nav class="tabs">
-      <button class="tab active" data-panel="chatPanel">Conversa</button>
-      <button class="tab" data-panel="learnPanel">Ensinar</button>
-      <button class="tab" data-panel="memoryPanel">Memória</button>
-    </nav>
-
-    <section id="learnPanel" class="panel hidden">
-      <h2>Ensinar ao Stylo</h2>
-      <p class="hint">Ensine um fato de cada vez. Exemplo: “A Lua é um satélite natural da Terra”.</p>
-      <form id="teachForm">
-        <label for="factInput">O que você quer ensinar?</label>
-        <textarea id="factInput" rows="3" placeholder="Ex.: Um triângulo tem três lados." required></textarea>
-        <button type="submit">Guardar ensinamento</button>
-      </form>
-      <div class="hint">Ele vai guardar suas palavras e tentar usá-las em conversas futuras.</div>
-    </section>
-
-    <section id="memoryPanel" class="panel hidden">
-      <h2>O que eu aprendi</h2>
-      <p class="hint">Conhecimentos e pistas de comportamento ficam salvos neste aparelho.</p>
-      <div id="memoryList"></div>
-      <div class="actions">
-        <button id="exportBtn" class="secondary">Exportar memória</button>
-        <label class="importLabel secondary">Importar memória<input type="file" id="importInput" accept="application/json"></label>
-        <button id="clearBtn" class="danger">Apagar memória</button>
-      </div>
-    </section>
-
-    <footer>Versão experimental 0.1 · memória neste aparelho</footer>
-  </main>
-  <script src="app.js"></script>
-</body>
-</html>
+<body><main class="app">
+  <header><div class="mark">S</div><div class="brand"><h1>Stylo</h1><p>conversando e aprendendo um pouquinho de cada vez</p></div><span class="offline" id="connection">● local</span></header>
+  <section class="intro" id="intro"><strong>Oi! Eu sou o Stylo.</strong><p>Podemos conversar normalmente. Se você quiser me ensinar algo, também posso guardar na memória. Não precisa transformar todo papo em aula!</p></section>
+  <div class="chat-tools" id="chatTools"><div><h2 id="chatTitle">Nova conversa</h2><button id="newChatBtn" type="button">＋ Nova conversa</button></div><div id="chatList" class="chat-list" aria-label="Suas conversas"></div></div>
+  <section class="chat" id="chat" aria-live="polite"></section>
+  <form id="composer" class="composer"><input id="messageInput" autocomplete="off" placeholder="Escreva uma mensagem..." aria-label="Mensagem"><button type="submit">Enviar</button></form>
+  <nav class="tabs"><button class="tab active" data-panel="chatPanel">Conversas</button><button class="tab" data-panel="learnPanel">Ensinar</button><button class="tab" data-panel="memoryPanel">Memória</button></nav>
+  <section id="learnPanel" class="panel hidden"><h2>Ensinar ao Stylo</h2><p class="hint">Use esta área quando quiser garantir que ele guarde uma informação. Você também pode escrever na conversa: “Quero te ensinar que...”</p><form id="teachForm"><label for="factInput">O que você quer ensinar?</label><textarea id="factInput" rows="3" placeholder="Ex.: Um triângulo tem três lados." required></textarea><button type="submit">Guardar ensinamento</button></form></section>
+  <section id="memoryPanel" class="panel hidden"><h2>O que eu aprendi</h2><p class="hint">Conhecimentos e pistas de comportamento ficam salvos neste aparelho. As conversas também ficam guardadas separadamente.</p><div id="memoryList"></div><div class="actions"><button id="exportBtn" class="secondary">Exportar dados</button><label class="importLabel secondary">Importar dados<input type="file" id="importInput" accept="application/json"></label><button id="clearBtn" class="danger">Apagar memória</button></div></section>
+  <footer>Versão experimental 0.2 · dados salvos neste aparelho</footer>
+</main><script src="app.js"></script></body></html>
